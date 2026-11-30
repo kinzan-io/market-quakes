@@ -132,6 +132,8 @@ key,date,prev_date,instrument,ticker,slug,class,group,sigma,return_pct,vol20_pct
 2026-08-13-usd-try,2026-08-13,2026-08-12,US Dollar / Turkish Lira,USD/TRY,usd-try,forex,fx_exotic,3.1,0.25,0.08,9,2026-07-30,200,4,https://kinzan.io/markets/quakes/2026-08-13-usd-try/,https://kinzan.io/markets/forex/usd-try/
 2026-08-14-shib-usd,2026-08-14,2026-08-13,Shiba Inu,SHIB,shib-usd,crypto,crypto_meme,3.4,25,7.35,2,2026-08-11,148,3,https://kinzan.io/markets/quakes/2026-08-14-shib-usd/,https://kinzan.io/markets/crypto/shib-usd/
 2026-08-17-lean-hogs,2026-08-17,2026-08-14,Lean Hogs,HOGS,lean-hogs,commodity,livestock,-16.2,-14.33,0.88,30,,199,9,https://kinzan.io/markets/quakes/2026-08-17-lean-hogs/,https://kinzan.io/markets/commodities/lean-hogs/
+2026-08-17-btc-usd,2026-08-17,2026-08-16,Bitcoin,BTC,btc-usd,crypto,crypto_major,3.9,2.69,0.69,1,,28,4,https://kinzan.io/markets/quakes/2026-08-17-btc-usd/,https://kinzan.io/markets/crypto/btc-usd/
+2026-08-17-aave-usd,2026-08-17,2026-08-16,Aave,AAVE,aave-usd,crypto,crypto_defi,3.1,3.91,1.26,1,,28,4,https://kinzan.io/markets/quakes/2026-08-17-aave-usd/,https://kinzan.io/markets/crypto/aave-usd/
 2026-08-17-usd-hkd,2026-08-17,2026-08-16,US Dollar / Hong Kong Dollar,USD/HKD,usd-hkd,forex,fx_exotic,-3,-0.03,0.01,32,,199,9,https://kinzan.io/markets/quakes/2026-08-17-usd-hkd/,https://kinzan.io/markets/forex/usd-hkd/
 2026-08-18-usd-php,2026-08-18,2026-08-17,US Dollar / Philippine Peso,USD/PHP,usd-php,forex,fx_exotic,3.8,1.26,0.33,33,,200,10,https://kinzan.io/markets/quakes/2026-08-18-usd-php/,https://kinzan.io/markets/forex/usd-php/
 2026-08-18-imx-usd,2026-08-18,2026-08-17,Immutable,IMX,imx-usd,crypto,crypto_l1,-3,-5.62,1.87,21,2026-07-27,200,10,https://kinzan.io/markets/quakes/2026-08-18-imx-usd/,https://kinzan.io/markets/crypto/imx-usd/
@@ -153,6 +155,7 @@ key,date,prev_date,instrument,ticker,slug,class,group,sigma,return_pct,vol20_pct
 2026-08-19-hbar-usd,2026-08-19,2026-08-18,Hedera,HBAR,hbar-usd,crypto,crypto_l1,4.2,4.92,1.17,54,,200,57,https://kinzan.io/markets/quakes/2026-08-19-hbar-usd/,https://kinzan.io/markets/crypto/hbar-usd/
 2026-08-19-aave-usd,2026-08-19,2026-08-18,Aave,AAVE,aave-usd,crypto,crypto_defi,4.1,8.89,2.17,54,,200,57,https://kinzan.io/markets/quakes/2026-08-19-aave-usd/,https://kinzan.io/markets/crypto/aave-usd/
 2026-08-19-cad-chf,2026-08-19,2026-08-18,Canadian Dollar / Swiss Franc,CAD/CHF,cad-chf,forex,fx_cross,-4,-1.24,0.31,34,,200,57,https://kinzan.io/markets/quakes/2026-08-19-cad-chf/,https://kinzan.io/markets/forex/cad-chf/
+2026-08-19-ada-usd,2026-08-19,2026-08-18,Cardano,ADA,ada-usd,crypto,crypto_l1,3.8,7.24,1.91,1,,28,25,https://kinzan.io/markets/quakes/2026-08-19-ada-usd/,https://kinzan.io/markets/crypto/ada-usd/
 2026-08-19-aud-chf,2026-08-19,2026-08-18,Australian Dollar / Swiss Franc,AUD/CHF,aud-chf,forex,fx_cross,-3.7,-1.2,0.32,14,2026-07-29,200,57,https://kinzan.io/markets/quakes/2026-08-19-aud-chf/,https://kinzan.io/markets/forex/aud-chf/
 2026-08-19-op-usd,2026-08-19,2026-08-18,Optimism,OP,op-usd,crypto,crypto_l1,3.7,9.66,2.61,54,,200,57,https://kinzan.io/markets/quakes/2026-08-19-op-usd/,https://kinzan.io/markets/crypto/op-usd/
 2026-08-19-avax-usd,2026-08-19,2026-08-18,Avalanche,AVAX,avax-usd,crypto,crypto_l1,3.5,6.89,1.97,54,,200,57,https://kinzan.io/markets/quakes/2026-08-19-avax-usd/,https://kinzan.io/markets/crypto/avax-usd/
@@ -160,13 +163,18 @@ key,date,prev_date,instrument,ticker,slug,class,group,sigma,return_pct,vol20_pct
 2026-08-19-usd-hkd,2026-08-19,2026-08-18,US Dollar / Hong Kong Dollar,USD/HKD,usd-hkd,forex,fx_exotic,-3.5,-0.05,0.01,34,,200,57,https://kinzan.io/markets/quakes/2026-08-19-usd-hkd/,https://kinzan.io/markets/forex/usd-hkd/
 2026-08-19-cotton,2026-08-19,2026-08-18,Cotton,COTTON,cotton,commodity,softs,3.4,3.42,1.01,32,,200,57,https://kinzan.io/markets/quakes/2026-08-19-cotton/,https://kinzan.io/markets/commodities/cotton/
 2026-08-19-usd-czk,2026-08-19,2026-08-18,US Dollar / Czech Koruna,USD/CZK,usd-czk,forex,fx_exotic,-3.4,-0.99,0.29,34,,200,57,https://kinzan.io/markets/quakes/2026-08-19-usd-czk/,https://kinzan.io/markets/forex/usd-czk/
+2026-08-19-bnb-usd,2026-08-19,2026-08-18,BNB,BNB,bnb-usd,crypto,crypto_major,3.3,3.8,1.15,4,,28,24,https://kinzan.io/markets/quakes/2026-08-19-bnb-usd/,https://kinzan.io/markets/crypto/bnb-usd/
 2026-08-19-inj-usd,2026-08-19,2026-08-18,Injective,INJ,inj-usd,crypto,crypto_defi,3.3,12.28,3.72,54,,200,57,https://kinzan.io/markets/quakes/2026-08-19-inj-usd/,https://kinzan.io/markets/crypto/inj-usd/
 2026-08-19-mstr,2026-08-19,2026-08-18,Strategy,MSTR,mstr,stock,equity_crypto,3.3,12.68,3.84,32,,200,57,https://kinzan.io/markets/quakes/2026-08-19-mstr/,https://kinzan.io/markets/stocks/mstr/
+2026-08-19-dot-usd,2026-08-19,2026-08-18,Polkadot,DOT,dot-usd,crypto,crypto_l1,3.2,5.09,1.59,0,,28,25,https://kinzan.io/markets/quakes/2026-08-19-dot-usd/,https://kinzan.io/markets/crypto/dot-usd/
+2026-08-19-uni-usd,2026-08-19,2026-08-18,Uniswap,UNI,uni-usd,crypto,crypto_defi,3.2,10.44,3.26,4,,28,24,https://kinzan.io/markets/quakes/2026-08-19-uni-usd/,https://kinzan.io/markets/crypto/uni-usd/
+2026-08-19-algo-usd,2026-08-19,2026-08-18,Algorand,ALGO,algo-usd,crypto,crypto_l1,3.1,5.44,1.75,0,,28,25,https://kinzan.io/markets/quakes/2026-08-19-algo-usd/,https://kinzan.io/markets/crypto/algo-usd/
 2026-08-19-eur-usd,2026-08-19,2026-08-18,Euro / US Dollar,EUR/USD,eur-usd,forex,fx_major,3.1,0.81,0.26,34,,200,57,https://kinzan.io/markets/quakes/2026-08-19-eur-usd/,https://kinzan.io/markets/forex/eur-usd/
 2026-08-19-ge,2026-08-19,2026-08-18,GE Aerospace,GE,ge,stock,equity_industrial,-3.1,-5.03,1.62,32,,200,57,https://kinzan.io/markets/quakes/2026-08-19-ge/,https://kinzan.io/markets/stocks/ge/
 2026-08-19-pfe,2026-08-19,2026-08-18,Pfizer,PFE,pfe,stock,equity_health,3.1,3.63,1.17,2,,199,59,https://kinzan.io/markets/quakes/2026-08-19-pfe/,https://kinzan.io/markets/stocks/pfe/
 2026-08-19-usd-dkk,2026-08-19,2026-08-18,US Dollar / Danish Krone,USD/DKK,usd-dkk,forex,fx_exotic,-3.1,-0.83,0.27,34,,200,57,https://kinzan.io/markets/quakes/2026-08-19-usd-dkk/,https://kinzan.io/markets/forex/usd-dkk/
 2026-08-19-dollar-index,2026-08-19,2026-08-18,US Dollar Index,DXY,dollar-index,index,index_us,-3,-0.82,0.27,32,,200,57,https://kinzan.io/markets/quakes/2026-08-19-dollar-index/,https://kinzan.io/markets/indices/dollar-index/
+2026-08-19-eur-gbp,2026-08-19,2026-08-18,Euro / British Pound,EUR/GBP,eur-gbp,forex,fx_cross,3,0.36,0.12,0,,197,61,https://kinzan.io/markets/quakes/2026-08-19-eur-gbp/,https://kinzan.io/markets/forex/eur-gbp/
 2026-08-19-eur-try,2026-08-19,2026-08-18,Euro / Turkish Lira,EUR/TRY,eur-try,forex,fx_exotic,3,0.94,0.31,1,,199,61,https://kinzan.io/markets/quakes/2026-08-19-eur-try/,https://kinzan.io/markets/forex/eur-try/
 2026-08-19-usd-mxn,2026-08-19,2026-08-18,US Dollar / Mexican Peso,USD/MXN,usd-mxn,forex,fx_exotic,-3,-0.64,0.21,3,,199,59,https://kinzan.io/markets/quakes/2026-08-19-usd-mxn/,https://kinzan.io/markets/forex/usd-mxn/
 2026-08-20-wmt,2026-08-20,2026-08-19,Walmart,WMT,wmt,stock,equity_consumer,-8,-9.15,1.14,33,,200,22,https://kinzan.io/markets/quakes/2026-08-20-wmt/,https://kinzan.io/markets/stocks/wmt/
@@ -176,7 +184,9 @@ key,date,prev_date,instrument,ticker,slug,class,group,sigma,return_pct,vol20_pct
 2026-08-20-bnb-usd,2026-08-20,2026-08-19,BNB,BNB,bnb-usd,crypto,crypto_major,3.3,4.54,1.38,20,2026-07-30,200,22,https://kinzan.io/markets/quakes/2026-08-20-bnb-usd/,https://kinzan.io/markets/crypto/bnb-usd/
 2026-08-20-avax-usd,2026-08-20,2026-08-19,Avalanche,AVAX,avax-usd,crypto,crypto_l1,3.2,7.85,2.45,0,2026-08-19,200,22,https://kinzan.io/markets/quakes/2026-08-20-avax-usd/,https://kinzan.io/markets/crypto/avax-usd/
 2026-08-20-fil-usd,2026-08-20,2026-08-19,Filecoin,FIL,fil-usd,crypto,crypto_l1,3.2,9.33,2.92,55,,200,22,https://kinzan.io/markets/quakes/2026-08-20-fil-usd/,https://kinzan.io/markets/crypto/fil-usd/
+2026-08-20-algo-usd,2026-08-20,2026-08-19,Algorand,ALGO,algo-usd,crypto,crypto_l1,3.1,7.25,2.34,0,2026-08-19,28,17,https://kinzan.io/markets/quakes/2026-08-20-algo-usd/,https://kinzan.io/markets/crypto/algo-usd/
 2026-08-20-etc-usd,2026-08-20,2026-08-19,Ethereum Classic,ETC,etc-usd,crypto,crypto_major,3.1,6.53,2.11,0,2026-08-19,200,22,https://kinzan.io/markets/quakes/2026-08-20-etc-usd/,https://kinzan.io/markets/crypto/etc-usd/
+2026-08-20-btc-usd,2026-08-20,2026-08-19,Bitcoin,BTC,btc-usd,crypto,crypto_major,3,5.44,1.81,0,2026-08-19,28,17,https://kinzan.io/markets/quakes/2026-08-20-btc-usd/,https://kinzan.io/markets/crypto/btc-usd/
 2026-08-20-imx-usd,2026-08-20,2026-08-19,Immutable,IMX,imx-usd,crypto,crypto_l1,3,6.23,2.08,1,2026-08-18,200,22,https://kinzan.io/markets/quakes/2026-08-20-imx-usd/,https://kinzan.io/markets/crypto/imx-usd/
 2026-08-20-rtx,2026-08-20,2026-08-19,RTX,RTX,rtx,stock,equity_industrial,-3,-3.66,1.22,4,,199,23,https://kinzan.io/markets/quakes/2026-08-20-rtx/,https://kinzan.io/markets/stocks/rtx/
 2026-08-21-bch-usd,2026-08-21,2026-08-20,Bitcoin Cash,BCH,bch-usd,crypto,crypto_major,16,28.9,1.81,56,,147,32,https://kinzan.io/markets/quakes/2026-08-21-bch-usd/,https://kinzan.io/markets/crypto/bch-usd/
@@ -201,6 +211,9 @@ key,date,prev_date,instrument,ticker,slug,class,group,sigma,return_pct,vol20_pct
 2026-08-21-algo-usd,2026-08-21,2026-08-20,Algorand,ALGO,algo-usd,crypto,crypto_l1,3.1,10.69,3.45,18,2026-08-02,147,32,https://kinzan.io/markets/quakes/2026-08-21-algo-usd/,https://kinzan.io/markets/crypto/algo-usd/
 2026-08-21-rough-rice,2026-08-21,2026-08-20,Rough Rice,RICE,rough-rice,commodity,grains,3.1,3.93,1.27,26,2026-07-15,147,32,https://kinzan.io/markets/quakes/2026-08-21-rough-rice/,https://kinzan.io/markets/commodities/rough-rice/
 2026-08-21-bnb-usd,2026-08-21,2026-08-20,BNB,BNB,bnb-usd,crypto,crypto_major,3,4.9,1.63,0,2026-08-20,147,32,https://kinzan.io/markets/quakes/2026-08-21-bnb-usd/,https://kinzan.io/markets/crypto/bnb-usd/
+2026-08-21-schw,2026-08-21,2026-08-20,Charles Schwab,SCHW,schw,stock,equity_financial,3,2.29,0.76,1,,147,34,https://kinzan.io/markets/quakes/2026-08-21-schw/,https://kinzan.io/markets/stocks/schw/
+2026-08-23-eur-aud,2026-08-23,2026-08-20,Euro / Australian Dollar,EUR/AUD,eur-aud,forex,fx_cross,-3.2,-0.78,0.24,1,,80,9,https://kinzan.io/markets/quakes/2026-08-23-eur-aud/,https://kinzan.io/markets/forex/eur-aud/
+2026-08-24-ma,2026-08-24,2026-08-21,Mastercard,MA,ma,stock,equity_financial,3.2,3.31,1.03,1,,199,6,https://kinzan.io/markets/quakes/2026-08-24-ma/,https://kinzan.io/markets/stocks/ma/
 2026-08-24-v,2026-08-24,2026-08-21,Visa,V,v,stock,equity_financial,3,3.06,1.02,4,,199,6,https://kinzan.io/markets/quakes/2026-08-24-v/,https://kinzan.io/markets/stocks/v/
 2026-08-25-usd-inr,2026-08-25,2026-08-24,US Dollar / Indian Rupee,USD/INR,usd-inr,forex,fx_exotic,-12.7,-2.27,0.18,38,,199,2,https://kinzan.io/markets/quakes/2026-08-25-usd-inr/,https://kinzan.io/markets/forex/usd-inr/
 2026-08-25-trx-usd,2026-08-25,2026-08-24,TRON,TRX,trx-usd,crypto,crypto_l1,-4.5,-2.52,0.56,60,,199,2,https://kinzan.io/markets/quakes/2026-08-25-trx-usd/,https://kinzan.io/markets/crypto/trx-usd/
@@ -217,6 +230,7 @@ key,date,prev_date,instrument,ticker,slug,class,group,sigma,return_pct,vol20_pct
 2026-08-28-feeder-cattle,2026-08-28,2026-08-27,Feeder Cattle,FEEDER,feeder-cattle,commodity,livestock,-6,-3.85,0.64,39,,147,12,https://kinzan.io/markets/quakes/2026-08-28-feeder-cattle/,https://kinzan.io/markets/commodities/feeder-cattle/
 2026-08-28-us-13-week-yield,2026-08-28,2026-08-27,US 13-Week Treasury Yield,US3M,us-13-week-yield,rate,sovereign_yield,4.1,1.41,0.34,39,,147,12,https://kinzan.io/markets/quakes/2026-08-28-us-13-week-yield/,https://kinzan.io/markets/rates/us-13-week-yield/
 2026-08-28-2-year-note-futures,2026-08-28,2026-08-27,2-Year T-Note Futures,ZT,2-year-note-futures,rate,bond_future,-3.1,-0.2,0.06,39,,147,12,https://kinzan.io/markets/quakes/2026-08-28-2-year-note-futures/,https://kinzan.io/markets/rates/2-year-note-futures/
+2026-08-28-amzn,2026-08-28,2026-08-27,Amazon,AMZN,amzn,stock,equity_tech,3,3.97,1.32,3,,147,16,https://kinzan.io/markets/quakes/2026-08-28-amzn/,https://kinzan.io/markets/stocks/amzn/
 2026-08-30-usd-try,2026-08-30,2026-08-27,US Dollar / Turkish Lira,USD/TRY,usd-try,forex,fx_exotic,4.7,0.53,0.11,41,,81,9,https://kinzan.io/markets/quakes/2026-08-30-usd-try/,https://kinzan.io/markets/forex/usd-try/
 2026-08-31-orange-juice,2026-08-31,2026-08-28,Orange Juice,OJ,orange-juice,commodity,softs,-3.5,-10.3,2.94,40,,198,4,https://kinzan.io/markets/quakes/2026-08-31-orange-juice/,https://kinzan.io/markets/commodities/orange-juice/
 2026-09-01-live-cattle,2026-09-01,2026-08-31,Live Cattle,CATTLE,live-cattle,commodity,livestock,-4.8,-3.93,0.82,41,,199,14,https://kinzan.io/markets/quakes/2026-09-01-live-cattle/,https://kinzan.io/markets/commodities/live-cattle/
