@@ -21,13 +21,14 @@ Full methodology: [kinzan.io/methodology](https://kinzan.io/methodology/).
 ## Coverage
 
 <!-- coverage:start -->
-**449 quakes** from 2026-06-26 to 2026-10-31, across 5 months.
+**568 quakes** from 2026-06-26 to 2026-11-30, across 6 months.
 
 | Month | Quakes | Files |
 |---|---:|---|
+| 2026-11 | 115 | [CSV](data/2026/2026-11.csv) · [JSON](data/2026/2026-11.json) |
 | 2026-10 | 115 | [CSV](data/2026/2026-10.csv) · [JSON](data/2026/2026-10.json) |
-| 2026-09 | 100 | [CSV](data/2026/2026-09.csv) · [JSON](data/2026/2026-09.json) |
-| 2026-08 | 135 | [CSV](data/2026/2026-08.csv) · [JSON](data/2026/2026-08.json) |
+| 2026-09 | 102 | [CSV](data/2026/2026-09.csv) · [JSON](data/2026/2026-09.json) |
+| 2026-08 | 137 | [CSV](data/2026/2026-08.csv) · [JSON](data/2026/2026-08.json) |
 | 2026-07 | 97 | [CSV](data/2026/2026-07.csv) · [JSON](data/2026/2026-07.json) |
 | 2026-06 | 2 | [CSV](data/2026/2026-06.csv) · [JSON](data/2026/2026-06.json) |
 <!-- coverage:end -->

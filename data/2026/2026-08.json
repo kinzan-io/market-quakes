@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "count": 135,
+  "count": 137,
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -2440,6 +2440,25 @@
       "instrument_url": "https://kinzan.io/markets/indices/cac-40/"
     },
     {
+      "key": "2026-08-27-ftse-mib",
+      "date": "2026-08-27",
+      "prev_date": "2026-08-26",
+      "instrument": "FTSE MIB",
+      "ticker": "MIB",
+      "slug": "ftse-mib",
+      "class": "index",
+      "group": "index_eu",
+      "sigma": -3.1,
+      "return_pct": -1.17,
+      "vol20_pct": 0.38,
+      "beats": 1,
+      "larger_since": null,
+      "measured": 199,
+      "stressed": 19,
+      "url": "https://kinzan.io/markets/quakes/2026-08-27-ftse-mib/",
+      "instrument_url": "https://kinzan.io/markets/indices/ftse-mib/"
+    },
+    {
       "key": "2026-08-27-usd-try",
       "date": "2026-08-27",
       "prev_date": "2026-08-26",
@@ -2476,6 +2495,25 @@
       "stressed": 12,
       "url": "https://kinzan.io/markets/quakes/2026-08-28-feeder-cattle/",
       "instrument_url": "https://kinzan.io/markets/commodities/feeder-cattle/"
+    },
+    {
+      "key": "2026-08-28-palladium",
+      "date": "2026-08-28",
+      "prev_date": "2026-08-27",
+      "instrument": "Palladium",
+      "ticker": "PALL",
+      "slug": "palladium",
+      "class": "metal",
+      "group": "precious",
+      "sigma": 4.2,
+      "return_pct": 6.8,
+      "vol20_pct": 1.62,
+      "beats": 2,
+      "larger_since": null,
+      "measured": 147,
+      "stressed": 18,
+      "url": "https://kinzan.io/markets/quakes/2026-08-28-palladium/",
+      "instrument_url": "https://kinzan.io/markets/metals/palladium/"
     },
     {
       "key": "2026-08-28-us-13-week-yield",

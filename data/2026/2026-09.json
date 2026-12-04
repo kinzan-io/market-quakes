@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 100,
+  "count": 102,
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -198,6 +198,25 @@
       "instrument_url": "https://kinzan.io/markets/forex/gbp-jpy/"
     },
     {
+      "key": "2026-09-02-bovespa",
+      "date": "2026-09-02",
+      "prev_date": "2026-09-01",
+      "instrument": "Bovespa",
+      "ticker": "BVSP",
+      "slug": "bovespa",
+      "class": "index",
+      "group": "index_other",
+      "sigma": 3.1,
+      "return_pct": 3.05,
+      "vol20_pct": 0.98,
+      "beats": 2,
+      "larger_since": null,
+      "measured": 199,
+      "stressed": 21,
+      "url": "https://kinzan.io/markets/quakes/2026-09-02-bovespa/",
+      "instrument_url": "https://kinzan.io/markets/indices/bovespa/"
+    },
+    {
       "key": "2026-09-02-eur-nzd",
       "date": "2026-09-02",
       "prev_date": "2026-09-01",
@@ -234,6 +253,25 @@
       "stressed": 18,
       "url": "https://kinzan.io/markets/quakes/2026-09-02-chf-jpy/",
       "instrument_url": "https://kinzan.io/markets/forex/chf-jpy/"
+    },
+    {
+      "key": "2026-09-02-eur-cad",
+      "date": "2026-09-02",
+      "prev_date": "2026-09-01",
+      "instrument": "Euro / Canadian Dollar",
+      "ticker": "EUR/CAD",
+      "slug": "eur-cad",
+      "class": "forex",
+      "group": "fx_cross",
+      "sigma": -3,
+      "return_pct": -0.4,
+      "vol20_pct": 0.13,
+      "beats": 3,
+      "larger_since": null,
+      "measured": 199,
+      "stressed": 19,
+      "url": "https://kinzan.io/markets/quakes/2026-09-02-eur-cad/",
+      "instrument_url": "https://kinzan.io/markets/forex/eur-cad/"
     },
     {
       "key": "2026-09-03-eur-jpy",
