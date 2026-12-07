@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 102,
+  "count": 103,
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -481,6 +481,25 @@
       "stressed": 10,
       "url": "https://kinzan.io/markets/quakes/2026-09-07-inj-usd/",
       "instrument_url": "https://kinzan.io/markets/crypto/inj-usd/"
+    },
+    {
+      "key": "2026-09-07-eur-jpy",
+      "date": "2026-09-07",
+      "prev_date": "2026-09-06",
+      "instrument": "Euro / Japanese Yen",
+      "ticker": "EUR/JPY",
+      "slug": "eur-jpy",
+      "class": "forex",
+      "group": "fx_cross",
+      "sigma": -3,
+      "return_pct": -1.38,
+      "vol20_pct": 0.46,
+      "beats": 1,
+      "larger_since": "2026-09-03",
+      "measured": 94,
+      "stressed": 10,
+      "url": "https://kinzan.io/markets/quakes/2026-09-07-eur-jpy/",
+      "instrument_url": "https://kinzan.io/markets/forex/eur-jpy/"
     },
     {
       "key": "2026-09-08-atom-usd",

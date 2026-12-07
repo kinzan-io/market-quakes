@@ -260,6 +260,7 @@ key,date,prev_date,instrument,ticker,slug,class,group,sigma,return_pct,vol20_pct
 2026-09-03-nzd-jpy,2026-09-03,2026-09-02,New Zealand Dollar / Japanese Yen,NZD/JPY,nzd-jpy,forex,fx_cross,-3,-1.47,0.49,0,2026-09-02,199,34,https://kinzan.io/markets/quakes/2026-09-03-nzd-jpy/,https://kinzan.io/markets/forex/nzd-jpy/
 2026-09-03-usd-huf,2026-09-03,2026-09-02,US Dollar / Hungarian Forint,USD/HUF,usd-huf,forex,fx_exotic,-3,-1.93,0.64,45,,199,34,https://kinzan.io/markets/quakes/2026-09-03-usd-huf/,https://kinzan.io/markets/forex/usd-huf/
 2026-09-07-inj-usd,2026-09-07,2026-09-06,Injective,INJ,inj-usd,crypto,crypto_defi,3.4,16.35,4.81,73,,95,10,https://kinzan.io/markets/quakes/2026-09-07-inj-usd/,https://kinzan.io/markets/crypto/inj-usd/
+2026-09-07-eur-jpy,2026-09-07,2026-09-06,Euro / Japanese Yen,EUR/JPY,eur-jpy,forex,fx_cross,-3,-1.38,0.46,1,2026-09-03,94,10,https://kinzan.io/markets/quakes/2026-09-07-eur-jpy/,https://kinzan.io/markets/forex/eur-jpy/
 2026-09-08-atom-usd,2026-09-08,2026-09-07,Cosmos,ATOM,atom-usd,crypto,crypto_l1,4.5,13.92,3.09,42,2026-07-27,199,12,https://kinzan.io/markets/quakes/2026-09-08-atom-usd/,https://kinzan.io/markets/crypto/atom-usd/
 2026-09-08-dot-usd,2026-09-08,2026-09-07,Polkadot,DOT,dot-usd,crypto,crypto_l1,4,17.47,4.37,74,,199,12,https://kinzan.io/markets/quakes/2026-09-08-dot-usd/,https://kinzan.io/markets/crypto/dot-usd/
 2026-09-08-intc,2026-09-08,2026-09-04,Intel,INTC,intc,stock,equity_semis,3,9.05,3.02,45,,199,12,https://kinzan.io/markets/quakes/2026-09-08-intc/,https://kinzan.io/markets/stocks/intc/
