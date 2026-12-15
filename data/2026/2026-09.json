@@ -1,6 +1,6 @@
 {
   "month": "2026-09",
-  "count": 103,
+  "count": 106,
   "license": {
     "id": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -464,6 +464,25 @@
       "instrument_url": "https://kinzan.io/markets/forex/usd-huf/"
     },
     {
+      "key": "2026-09-04-nflx",
+      "date": "2026-09-04",
+      "prev_date": "2026-09-03",
+      "instrument": "Netflix",
+      "ticker": "NFLX",
+      "slug": "nflx",
+      "class": "stock",
+      "group": "equity_tech",
+      "sigma": -3,
+      "return_pct": -5.35,
+      "vol20_pct": 1.78,
+      "beats": 0,
+      "larger_since": null,
+      "measured": 145,
+      "stressed": 7,
+      "url": "https://kinzan.io/markets/quakes/2026-09-04-nflx/",
+      "instrument_url": "https://kinzan.io/markets/stocks/nflx/"
+    },
+    {
       "key": "2026-09-07-inj-usd",
       "date": "2026-09-07",
       "prev_date": "2026-09-06",
@@ -654,6 +673,25 @@
       "instrument_url": "https://kinzan.io/markets/indices/euro-stoxx-50/"
     },
     {
+      "key": "2026-09-09-aex",
+      "date": "2026-09-09",
+      "prev_date": "2026-09-08",
+      "instrument": "AEX",
+      "ticker": "AEX",
+      "slug": "aex",
+      "class": "index",
+      "group": "index_eu",
+      "sigma": -3,
+      "return_pct": -1.27,
+      "vol20_pct": 0.42,
+      "beats": 3,
+      "larger_since": null,
+      "measured": 199,
+      "stressed": 11,
+      "url": "https://kinzan.io/markets/quakes/2026-09-09-aex/",
+      "instrument_url": "https://kinzan.io/markets/indices/aex/"
+    },
+    {
       "key": "2026-09-09-dax-40",
       "date": "2026-09-09",
       "prev_date": "2026-09-08",
@@ -766,6 +804,25 @@
       "stressed": 29,
       "url": "https://kinzan.io/markets/quakes/2026-09-10-2-year-note-futures/",
       "instrument_url": "https://kinzan.io/markets/rates/2-year-note-futures/"
+    },
+    {
+      "key": "2026-09-10-10-year-note-futures",
+      "date": "2026-09-10",
+      "prev_date": "2026-09-09",
+      "instrument": "10-Year T-Note Futures",
+      "ticker": "ZN",
+      "slug": "10-year-note-futures",
+      "class": "rate",
+      "group": "bond_future",
+      "sigma": -3,
+      "return_pct": -0.66,
+      "vol20_pct": 0.22,
+      "beats": 3,
+      "larger_since": null,
+      "measured": 199,
+      "stressed": 28,
+      "url": "https://kinzan.io/markets/quakes/2026-09-10-10-year-note-futures/",
+      "instrument_url": "https://kinzan.io/markets/rates/10-year-note-futures/"
     },
     {
       "key": "2026-09-10-us-5-year-yield",
